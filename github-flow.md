@@ -20,3 +20,5 @@ evitando que alterações incompletas ou incorretas prejudiquem o projeto.
 
 No diff do GitHub, a cor vermelha representa as linhas que foram removidas ou substituídas, enquanto a cor verde representa 
 as linhas que foram adicionadas. Assim, é possível visualizar e comparar facilmente o que mudou em um arquivo.
+
+<img width="1890" height="823" alt="Captura de tela 2026-12-01 143814" src="https://github.com/user-attachments/assets/1a9bab6d-af12-42dc-9c0b-bc2e29e57635" />
