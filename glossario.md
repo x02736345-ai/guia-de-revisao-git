@@ -27,3 +27,5 @@ O Git pode utilizar em momento sem internet,já Github não.
 
 ## O que é Merge?
 É quando realizar uma junçaõ entre um branch e main.
+
+<img width="855" height="705" alt="Captura de tela 2026-12-01 144847" src="https://github.com/user-attachments/assets/38532484-ae27-4028-be3a-f354a2053077" />
